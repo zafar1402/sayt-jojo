@@ -1,0 +1,39 @@
+
+
+
+@media (max-width: 991px) {
+    .menu_btn{
+        font-size: 24px;
+        color: #fff;
+    }
+    .navbar-toggler{
+        border-color: #fff !important;
+    }
+    
+    .navbar-toggler , .navbar-brand{
+        order: -1;
+    }
+    .header__nav-icon{
+        margin-left: 0;
+    }
+    
+    .header__nav-link{
+        font-size: 16px;
+    }
+    
+    .nav-item{
+        margin-top: 7px;
+        margin-bottom: 7px;
+    }
+    
+    .header__nav{
+        background: #333333a4;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .unline{
+        border-right: none;
+    }
+}
